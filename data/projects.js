@@ -17,7 +17,7 @@ TopProjects.push(new project("Beastro", "2026", "img/Beastro/heroBeastro.jpg", "
 // TODO: make it beautiful to add : The Adventure Maker
 TopProjects.push(new project("Wonderbox", "2021", "img/wonderbox/hero.jpg", "https://www.youtube.com/watch?v=qy8e6t-KgE8", "Wonderbox is an action-adventure maker where you can create, play, and share endless adventures. Released on Apple Arcade", ["Unreal", "Mobile", "Professional"]));
 
-TopProjects.push(new project("Star Botanist", "2019", "img/star-botanist/0.png", "https://www.behance.net/gallery/76301843/Star-Botanist", "An adventure through an alien and mysterious planet", ["Unity", "Mobile", "Professional"]));
+TopProjects.push(new project("Star Botanist", "2019", "img/star-botanist/0.png", "https://www.youtube.com/watch?v=-EhzvY7CKKs", "An adventure through an alien and mysterious planet", ["Unity", "Mobile", "Professional"]));
 
 TopProjects.push(new project("Bagaço", "2019", "img/bagaco/title.png", "https://lawendt.itch.io/bagaco", "Experimental game which uses photomontage (collage) and vignettes as a form of expressing feelings and outflow.", ["Unity", "Personal", "University"]));
 
@@ -29,7 +29,7 @@ TopProjects.push(new project("Angry Pucks", "2018", "img/angry-pucks_.png", "htt
 
 TopProjects.push(new project("Sheppy The Dog", "2016", "img/sheppy.png", "https://www.youtube.com/watch?v=EL2cYiGDQfo", "Help a charismatic dog to herd the sheep back to the barn and enjoy your day at the farm.", ["Unity", "Mobile", "Professional"]));  
 
-TopProjects.push(new project("Sheppy The Dog: Quest!", "2018", "img/sheppy-quest/0.png", "https://www.behance.net/gallery/70381037/Sheppy-the-Dog-Quest", "Help Sheppy guide the scattered sheep and complete quests to gain bones!", ["Unity", "Mobile", "Professional"]));   
+TopProjects.push(new project("Sheppy The Dog: Quest!", "2018", "img/sheppy-quest/0.png", "https://www.youtube.com/watch?v=qs7rWh_e32s", "Help Sheppy guide the scattered sheep and complete quests to gain bones!", ["Unity", "Mobile", "Professional"]));   
 
 
 
