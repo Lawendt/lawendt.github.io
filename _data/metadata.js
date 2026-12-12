@@ -1,11 +1,11 @@
 export default {
-	title: "Lawendt",
-	url: "https://lawendt.github.io/",
+	title: "Eleventy Base Blog v9",
+	url: "https://example.com/",
 	language: "en",
-	description: "Luiz Wendt makes games and other things, maybe",
+	description: "I am writing about my experiences as a naval navel-gazer.",
 	author: {
-		name: "Luiz A. Wendt",
-		email: "luizawendt@gmail.com",
-		url: "https://lawendt.github.io/about/"
+		name: "Your Name Here",
+		email: "youremailaddress@example.com",
+		url: "https://example.com/about-me/"
 	}
 }
